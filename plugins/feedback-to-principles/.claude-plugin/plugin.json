@@ -1,0 +1,9 @@
+{
+  "name": "feedback-to-principles",
+  "version": "1.0.0",
+  "description": "Turn repeated product feedback into 3 to 7 yes-or-no principles, then check the whole product against them.",
+  "license": "MIT",
+  "author": {
+    "name": "dennis7676"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "as_of": "2026-03-20",
+  "project": "recipe-box",
+  "cases": [
+    {
+      "id": "C1",
+      "date": "2026-03-02",
+      "said": "I deleted a recipe by accident and it was gone.",
+      "need": "Take back a mistake.",
+      "property": "undo"
+    },
+    {
+      "id": "C2",
+      "date": "2026-03-04",
+      "said": "Changing the servings overwrote my old numbers.",
+      "need": "Get back the state before a change.",
+      "property": "undo"
+    },
+    {
+      "id": "C3",
+      "date": "2026-03-05",
+      "said": "The import failed. What now?",
+      "need": "Know what to do after a failure.",
+      "property": "next-step"
+    },
+    {
+      "id": "C4",
+      "date": "2026-03-09",
+      "said": "The photo upload only says error.",
+      "need": "Know how to recover.",
+      "property": "next-step"
+    },
+    {
+      "id": "C5",
+      "date": "2026-03-10",
+      "said": "Is it still saving?",
+      "need": "See that work is in progress.",
+      "property": "visible-progress"
+    },
+    {
+      "id": "C6",
+      "date": "2026-03-12",
+      "said": "Why did the search box move?",
+      "need": "Find a control where it was before.",
+      "property": "steady-layout"
+    },
+    {
+      "id": "C7",
+      "date": "2026-03-14",
+      "said": "The save button is on the other side here.",
+      "need": "Use the same hand movement on every page.",
+      "property": "steady-layout"
+    },
+    {
+      "id": "C8",
+      "date": "2026-03-15",
+      "said": "The orange is too loud.",
+      "need": "Read without being distracted.",
+      "property": "calm-color"
+    }
+  ],
+  "principles": [
+    {
+      "id": "P1",
+      "property": "undo",
+      "text": "Every change can be taken back",
+      "question": "Can I take back this change from the same screen?",
+      "status": "active",
+      "last_review": "2026-03-06"
+    },
+    {
+      "id": "P2",
+      "property": "next-step",
+      "text": "An error names the next step",
+      "question": "Errors should feel helpful",
+      "status": "active",
+      "last_review": "2026-03-10"
+    },
+    {
+      "id": "P3",
+      "property": "visible-progress",
+      "text": "Work in progress is visible",
+      "question": "Does this screen show that work is still going on?",
+      "status": "active",
+      "last_review": "2026-03-11"
+    }
+  ]
+}

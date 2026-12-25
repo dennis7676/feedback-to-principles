@@ -1,0 +1,14 @@
+{
+  "name": "feedback-to-principles-catalog",
+  "owner": {
+    "name": "dennis7676"
+  },
+  "description": "Turn repeated product feedback into 3 to 7 yes-or-no principles, then check the whole product against them.",
+  "plugins": [
+    {
+      "name": "feedback-to-principles",
+      "source": "./plugins/feedback-to-principles",
+      "description": "Turn repeated product feedback into 3 to 7 yes-or-no principles, then check the whole product against them."
+    }
+  ]
+}
