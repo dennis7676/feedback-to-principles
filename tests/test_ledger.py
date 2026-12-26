@@ -47,6 +47,12 @@ class LedgerTest(unittest.TestCase):
         self.addCleanup(env.stop)
         self.cfg = settings.load(str(self.root))
 
+    def test_missing_folder_says_what_to_do(self):
+        with self.assertRaisesRegex(ValueError, "Run setup --directory"):
+            settings.load()
+        with self.assertRaisesRegex(ValueError, "Folder not found: .*absent"):
+            settings.load(str(self.root / "absent"))
+
     def put(self, name, data):
         (self.root / (name + ".json")).write_text(json.dumps(data), encoding="utf-8")
 
@@ -142,6 +148,11 @@ class LedgerTest(unittest.TestCase):
         self.assertEqual([row["id"] for row in data["cases"]], ["C1", "C2", "C3"])
         self.assertEqual(data["note"], "kept")
         self.assertEqual([p.name for p in self.root.iterdir()], ["one.json"])
+
+    def test_property_takes_any_language_but_no_spaces(self):
+        self.assertEqual(main.label_of("\ub2e4\uc74c-\ub2e8\uacc4"), "\ub2e4\uc74c-\ub2e8\uacc4")
+        with self.assertRaisesRegex(ValueError, "without spaces"):
+            main.label_of("next step")
 
     def test_add_rejects_missing_need_and_shared_ledger(self):
         quiet(main.new, self.cfg, "one")

@@ -2,11 +2,31 @@
 
 [한국어](README.md)
 
-Use this when you are giving your coding agent the same kind of feedback for the third time. Instead of fixing one more screen, find the property that several complaints share, write it down as a principle, and check the whole product against it. You and your agent find the principles. The tool keeps one ledger file per project and judges fixed rules only.
+**Stop giving the same feedback again: group similar comments into one question and check the whole product with it.**
+
+![Two similar comments grouped into one question](docs/overview.svg)
+
+## When to use it
+
+- You are giving your agent the same kind of feedback for the third time.
+- The screen you fixed is better, but the others are not.
+- You want to turn scattered comments into a standard for the team.
+
+## Get started
+
+1. In a terminal on a computer with Claude Code, run two lines.
+
+<pre>claude plugin marketplace add dennis7676/feedback-to-principles
+claude plugin install feedback-to-principles@feedback-to-principles-catalog</pre>
+
+2. Open a new session, type `/feedback-to-principles:feedback-to-principles` and say: **"Collect my feedback so far and turn it into principles"**
+3. You get 3 to 7 principles per project. Each one has a question you can answer with yes or no by looking at a screen. Then you check the whole product with those questions.
+
+You and your agent find the principles. The tool keeps one ledger file per project and judges fixed rules only.
 
 ## Try it in 30 seconds
 
-From the project root, run the synthetic example. It judges one made-up project that ships with the repository and reads nothing else on your computer.
+You can look before you install. Download the repository and, from its root, run the synthetic example. It judges one made-up project that ships with the repository and reads nothing else on your computer.
 
 ```sh
 tool=plugins/feedback-to-principles/scripts/main.py
@@ -49,6 +69,8 @@ The author used this procedure on 9 projects from July to October 2026 and wrote
 - When held cases are not written down, nobody notices the second one.
 
 ## Install
+
+The quickest way is the two lines in [Get started](#get-started). Below is how to use a downloaded copy.
 
 Clone or unzip the project on macOS or Linux. Use Python 3.9 or newer. No additional packages are required. Other coding agents can run the same commands.
 
@@ -138,7 +160,9 @@ With Git, run `git pull --ff-only`. With a ZIP, unpack the new release into a ne
 - "Name the property" means the label is empty or contains spaces.
 - "two principles for one property" means you need to merge them.
 - When you merge close principles, also change the property of their cases to the label you keep. Otherwise those cases go back on hold.
-- For a path error, check that the folder and the ledger exist. In a new terminal, set the tool variable from the example again.
+- "No folder is set yet" means setup has not run. Follow "Set up your folder" first.
+- "Folder not found" means the folder does not exist. Create it or choose another one.
+- For another path error, check that the ledger exists. In a new terminal, set the tool variable from the example again.
 
 ## Related work
 

@@ -28,7 +28,7 @@ def day(value, label):
 def label_of(value):
     text = unicodedata.normalize("NFC", str(value or "")).strip().casefold()
     if not PROPERTY.fullmatch(text):
-        raise ValueError("Name the property with letters, digits and dashes, for example next-step.")
+        raise ValueError("Name the property with letters of any language, digits and dashes, without spaces, for example next-step.")
     return text
 
 
@@ -252,7 +252,7 @@ def main():
     parser.add_argument("--project")
     parser.add_argument("--said", help="the feedback in the words that were used")
     parser.add_argument("--need", help="what the person could not do")
-    parser.add_argument("--property", help="short label for what the case has in common with others")
+    parser.add_argument("--property", help="short label for what the case has in common with others, without spaces")
     parser.add_argument("--date", help="date of the feedback, today if omitted")
     args = parser.parse_args()
     if args.command == "example":
